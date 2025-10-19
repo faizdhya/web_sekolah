@@ -65,8 +65,14 @@
   object-fit: contain;
 }
 
-.card:hover {
+.card-s:hover {
   transform: translateY(-8px);
   box-shadow: 0 12px 20px rgba(0, 0, 0, 0.15);
   transition: 0.3s ease;
+}
+
+.fto{
+  width: 20rem;
+  height: 200px;
+  object-fit: contain;
 }

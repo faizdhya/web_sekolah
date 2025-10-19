@@ -1,22 +1,24 @@
 <?php 
-include "nav.php";
+include "komponen/nav.php";
 
-$page = isset($_GET['page']) ? $_GET['page'] : 'home';
+$page = isset($_GET['page']) ? $_GET['page'] : 'beranda';
 
-if ($page == "home") {
-    include "home.php";
+if ($page == "beranda") {
+    include "page/home.php";
 } elseif ($page == "identitas") {
-    include "identitas.php";
+    include "page/identitas.php";
 }elseif ($page == "galeri") {
-    include "galeri.php";
+    include "page/galeri.php";
 }elseif ($page == "vm") {
-    include "vm.php";
+    include "page/vm.php";
 }elseif ($page == "ekskul") {
-    include "ekskul.php";
+    include "page/ekskul.php";
+}elseif ($page == "berita1") {
+    include "page/berita1.php";
 }
 else {
     echo "<h5>Halaman tidak ditemukan</h5>";
 }
 
-include "footer.php";
+include "komponen/footer.php";
 ?>

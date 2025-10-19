@@ -14,7 +14,7 @@
     <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-lg sticky-top">
         <div class="container">
             <a class="navbar-brand" href="index.php">
-                <img src="asset/Logo_SMK_Negeri_4_Tasikmalaya.png" alt="" class="lgo">
+                <img src="asset/logo/Logo_SMK_Negeri_4_Tasikmalaya.png" alt="" class="lgo">
             </a>
             <a class="navbar-brand" href="index.php">SMK Negeri 4 Tasikmalaya</a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarText" aria-controls="navbarText" aria-expanded="false" aria-label="Toggle navigation">
@@ -23,7 +23,7 @@
             <div class="collapse navbar-collapse text-right" id="navbarText">
                 <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
                     <li class="nav-item">
-                        <a class="nav-link active" aria-current="page" href="index.php?page=home">Beranda</a>
+                        <a class="nav-link active" aria-current="page" href="index.php?page=beranda">Beranda</a>
                     </li>
                     <li class="nav-item">
                         <a class="nav-link active" aria-current="page" href="index.php?page=galeri">Galeri</a>

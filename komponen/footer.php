@@ -15,10 +15,10 @@
     <div class="container py-4">
       <div class="row">
         <div class="col-1 md">
-          <img src="asset\logo.png" class="logo mt-4">
+          <img src="asset\\logo\logo.png" class="logo mt-4">
         </div>
-        <div class="col-xl-1 "><img src="asset\logo_jawa_barat.png" class="logo mt-4"></div>
-        <div class="col-xl-1 "><img src="asset\Logo_SMK_Negeri_4_Tasikmalaya.png" class="logo mt-4"></div>
+        <div class="col-xl-1 "><img src="asset\logo\logo_jawa_barat.png" class="logo mt-4"></div>
+        <div class="col-xl-1 "><img src="asset\logo\Logo_SMK_Negeri_4_Tasikmalaya.png" class="logo mt-4"></div>
         <div class="col-xl-9 ">
           <p class="text text-center mt-5 text-putih">SMK Negeri 4 Tasikmalaya unggul dalam prestasi, berwawasan lingkungan dan
             ramah sosial di tahun 2024</p>
